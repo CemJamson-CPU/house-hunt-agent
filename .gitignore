@@ -1,0 +1,8 @@
+.vscode
+.venv
+__pycache__
+price_model.joblib
+.env
+notebooks/chroma_db/
+users.sqlite3
+users.sqlite3-*
